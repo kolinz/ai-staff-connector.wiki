@@ -8,7 +8,12 @@ AI Staff ConnectorをインストールするPCまたはオンプレミス環境
 * Virtual Audio Cable
   * WindowsおよびMacの場合は、Virtual Audio Cableの[公式サイト](https://vb-audio.com/Cable/)から、Zip形式のインストーラーをダウンロードしてインストールする。Linuxでは、PulseAudioなどで、Vitual Audio Cableと同じことを行う。
 * Docker Desktop
+  * Docker Desktopの[公式サイト](https://www.docker.com/ja-jp/products/docker-desktop/)にアクセスし、インストーラーをダウンロードしてインストールします。
 * Ollama
+  * Ollamaの[公式サイト](https://ollama.com/)にアクセスし、インストーラーをダウンロードしてインストールします。
+* IBM Granite 4 
+  * Ollamaのインストール後、Ollamaを起動し、下記のコマンドを実行します。
+  * 
 * Dify Community
 
 * VOICEVOX
