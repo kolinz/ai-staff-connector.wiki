@@ -20,12 +20,27 @@ AI Staff ConnectorをインストールするPCまたはオンプレミス環境
 * Node-RED
   * Node-REDをインストールするために、Node.jsが必要なので、Node.jsをNode.jsの[公式サイト](https://nodejs.org/ja/)からインストーラーダウンロードし、インストールする。Node.jsのバージョンは、LTSと付いているものが良い。
   * Node-REDの公式サイトの[Getting Started](https://nodered.org/docs/getting-started/)をもとに、Node-REDをインストールする。
+
+# AI Staff Connectorのインストール
 * Pythonライブラリのインストール
   * AI Staff ConnectorAI Staff Connectorに必要やPythonライブラリをインストールします。下記のコマンドを実行します。
   * Windows環境の場合
+    * `git clone https://github.com/kolinz/ai-staff-connector.git`
+    * `cd ai-staff-connector`
+    * `python -m venv myvenv`
+    * `.\myvenv\Scripts\Activate.ps1`
+    * `pip install --upgrade pip`
+    * `python.exe -m pip install --upgrade pip`
     * `pip install ibm-watson pyaudio SpeechRecognition python-dotenv requests openai faster-whisper flask`
-
-# AI Staff Connectorのインストール
+  * Mac環境の場合
+    * `brew update`
+    * `brew install portaudio`
+    * `git clone https://github.com/kolinz/ai-staff-connector.git`
+    * `cd ai-staff-connector`
+    * `python -m venv myvenv`
+    * `source myvenv/bin/activate`
+    * `pip install --upgrade pip`
+    * `pip install ibm-watson pyaudio SpeechRecognition python-dotenv requests openai faster-whisper flask`
 
 
 # AI Staff Connectorの起動
