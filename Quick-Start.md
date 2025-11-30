@@ -35,6 +35,7 @@ AI Staff ConnectorをインストールするPCまたはオンプレミス環境
     * `git clone https://github.com/kolinz/ai-staff-connector.git`
     * `cd ai-staff-connector`
     * `python -m venv myvenv`
+    * `Set-ExecutionPolicy RemoteSigned CurrentUser`
     * `.\myvenv\Scripts\Activate.ps1`
     * `pip install --upgrade pip`
     * `python.exe -m pip install --upgrade pip`
